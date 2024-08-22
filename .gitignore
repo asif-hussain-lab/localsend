@@ -1,0 +1,12 @@
+/.fvm
+.idea
+
+# Linux AppImage
+/app/AppDir
+/app/appimage-build
+
+.refena_inspector/
+
+/secrets
+config.bat
+node_modules
