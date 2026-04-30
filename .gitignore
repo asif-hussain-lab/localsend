@@ -8,3 +8,5 @@
 .refena_inspector/
 
 /secrets
+config.bat
+node_modules
